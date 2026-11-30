@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainline\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 10:22-0400\n"
+"POT-Creation-Date: 2026-11-30 18:49-0500\n"
 "PO-Revision-Date: 2024-01-05 13:29+0300\n"
 "Last-Translator: Sabri Ünal <libreajans@gmail.com>\n"
 "Language-Team: Turkish\n"
@@ -282,7 +282,7 @@ msgstr ""
 msgid "Notifications are disabled"
 msgstr "Bildirimler devre dışı bırakılmış"
 
-#: src/Common/Main.vala:546
+#: src/Common/Main.vala:547
 msgid "Can not reach site"
 msgstr "Siteye ulaşılamıyor"
 
@@ -291,7 +291,7 @@ msgstr "Siteye ulaşılamıyor"
 msgid "!!! Error running %s"
 msgstr "!!! %s çalışırken hata"
 
-#: src/lib/l_exec.vala:7 src/Gtk/MainWindow.vala:344
+#: src/lib/l_exec.vala:9 src/Gtk/MainWindow.vala:344
 msgid "Unable to launch"
 msgstr "Başlatılamadı"
 

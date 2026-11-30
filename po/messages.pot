@@ -5,9 +5,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: mainline 1.4.14\n"
+"Project-Id-Version: mainline 1.4.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 10:22-0400\n"
+"POT-Creation-Date: 2026-11-30 18:50-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -283,7 +283,7 @@ msgstr ""
 msgid "Notifications are disabled"
 msgstr ""
 
-#: src/Common/Main.vala:546
+#: src/Common/Main.vala:547
 msgid "Can not reach site"
 msgstr ""
 
@@ -292,7 +292,7 @@ msgstr ""
 msgid "!!! Error running %s"
 msgstr ""
 
-#: src/lib/l_exec.vala:7 src/Gtk/MainWindow.vala:344
+#: src/lib/l_exec.vala:9 src/Gtk/MainWindow.vala:344
 msgid "Unable to launch"
 msgstr ""
 
