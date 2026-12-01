@@ -104,4 +104,14 @@ namespace l_misc {
 		return (FileUtils.test(path, t));
 	}
 
+	public string? sha256_file(string path) {
+		var fs = FileStream.open(path, "rb");
+		if (fs == null) return null;
+		var cs = new Checksum(ChecksumType.SHA256);
+		uint8 buf[65536];
+		size_t n;
+		while ((n = fs.read(buf)) > 0) cs.update(buf, n);
+		return cs.get_string();
+	}
+
 }

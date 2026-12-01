@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainline\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 18:49-0500\n"
+"POT-Creation-Date: 2026-11-30 21:08-0500\n"
 "PO-Revision-Date: 2023-08-10 00:24+0200\n"
 "Last-Translator: Matthaiks\n"
 "Language-Team: Polish\n"
@@ -125,101 +125,116 @@ msgstr "Dostępne jądra"
 msgid "Kernel"
 msgstr "Jądro"
 
-#: src/Common/LinuxKernel.vala:1038
+#: src/Common/LinuxKernel.vala:1033
 msgid "checksums enabled"
 msgstr "włączone sumy kontrolne"
 
-#: src/Common/LinuxKernel.vala:1065
+#: src/Common/LinuxKernel.vala:1068
 #, c-format
 msgid "Downloading %s"
 msgstr "Pobieranie %s"
 
-#: src/Common/LinuxKernel.vala:1097
+#: src/Common/LinuxKernel.vala:1085
+#, c-format
+msgid "Incomplete download: %s"
+msgstr ""
+
+#: src/Common/LinuxKernel.vala:1095
+#, c-format
+msgid "No checksum for %s"
+msgstr ""
+
+#: src/Common/LinuxKernel.vala:1098
+#, c-format
+msgid "Checksum mismatch: %s"
+msgstr ""
+
+#: src/Common/LinuxKernel.vala:1118
 msgid "Lock/Unlock: no kernels specified"
 msgstr "Zablokuj/odblokuj: nie określono jąder"
 
-#: src/Common/LinuxKernel.vala:1099
+#: src/Common/LinuxKernel.vala:1120
 msgid "lock"
 msgstr "zablokuj"
 
-#: src/Common/LinuxKernel.vala:1100
+#: src/Common/LinuxKernel.vala:1121
 msgid "unlock"
 msgstr "odblokuj"
 
-#: src/Common/LinuxKernel.vala:1105
+#: src/Common/LinuxKernel.vala:1126
 msgid "ok"
 msgstr "ok"
 
-#: src/Common/LinuxKernel.vala:1105
+#: src/Common/LinuxKernel.vala:1126
 msgid "failed"
 msgstr "niepowodzenie"
 
-#: src/Common/LinuxKernel.vala:1117
+#: src/Common/LinuxKernel.vala:1138
 msgid "Download: no downloadable kernels specified"
 msgstr "Pobieranie: nie określono jąder do pobrania"
 
-#: src/Common/LinuxKernel.vala:1138
+#: src/Common/LinuxKernel.vala:1159
 #, c-format
 msgid "%s is already installed"
 msgstr "%s jest już zainstalowane"
 
-#: src/Common/LinuxKernel.vala:1143 src/Common/LinuxKernel.vala:1191
-#: src/Common/LinuxKernel.vala:1235
+#: src/Common/LinuxKernel.vala:1164 src/Common/LinuxKernel.vala:1212
+#: src/Common/LinuxKernel.vala:1256
 #, c-format
 msgid "%s is locked"
 msgstr "%s jest zablokowane"
 
-#: src/Common/LinuxKernel.vala:1148
+#: src/Common/LinuxKernel.vala:1169
 #, c-format
 msgid "%s is invalid"
 msgstr "%s jest nieprawidłowe"
 
-#: src/Common/LinuxKernel.vala:1153
+#: src/Common/LinuxKernel.vala:1174
 #, c-format
 msgid "%s download failed"
 msgstr "Pobieranie %s nie powiodło się"
 
-#: src/Common/LinuxKernel.vala:1157
+#: src/Common/LinuxKernel.vala:1178
 #, c-format
 msgid "Installing %s"
 msgstr "Instalowanie %s"
 
-#: src/Common/LinuxKernel.vala:1161
+#: src/Common/LinuxKernel.vala:1182
 msgid "Install: no installable kernels specified"
 msgstr "Instalowanie: nie określono jąder do zainstalowania"
 
-#: src/Common/LinuxKernel.vala:1186 src/Common/LinuxKernel.vala:1227
+#: src/Common/LinuxKernel.vala:1207 src/Common/LinuxKernel.vala:1248
 #, c-format
 msgid "%s is running"
 msgstr "%s jest uruchomione"
 
-#: src/Common/LinuxKernel.vala:1195
+#: src/Common/LinuxKernel.vala:1216
 #, c-format
 msgid "Uninstalling %s"
 msgstr "Odinstalowywanie %s"
 
-#: src/Common/LinuxKernel.vala:1198
+#: src/Common/LinuxKernel.vala:1219
 msgid "found"
 msgstr "znalezione"
 
-#: src/Common/LinuxKernel.vala:1202
+#: src/Common/LinuxKernel.vala:1223
 msgid "Uninstall: no uninstallable packages found"
 msgstr "Odinstalowanie: nie znaleziono pakietów, które można odinstalować"
 
-#: src/Common/LinuxKernel.vala:1231
+#: src/Common/LinuxKernel.vala:1252
 #, c-format
 msgid "%s is the highest installed version"
 msgstr "%s to najwyższa zainstalowana wersja"
 
-#: src/Common/LinuxKernel.vala:1243
+#: src/Common/LinuxKernel.vala:1264
 msgid "Could not find running kernel in list"
 msgstr "Nie można znaleźć uruchomionego jądra na liście"
 
-#: src/Common/LinuxKernel.vala:1248
+#: src/Common/LinuxKernel.vala:1269
 msgid "No old kernels to uninstall"
 msgstr "Brak starych jąder do odinstalowania"
 
-#: src/Common/LinuxKernel.vala:1261
+#: src/Common/LinuxKernel.vala:1282
 msgid "No updates"
 msgstr "Brak aktualizacji"
 
