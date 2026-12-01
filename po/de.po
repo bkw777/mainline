@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainline\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:08-0500\n"
+"POT-Creation-Date: 2026-11-30 21:28-0500\n"
 "PO-Revision-Date: 2023-02-20 18:40+0100\n"
 "Last-Translator: Tobyw121 <Tobiasw763@gmail.com>\n"
 "Language-Team: German\n"
@@ -13,229 +13,229 @@ msgstr ""
 "X-Launchpad-Export-Date: 2017-04-13 11:48+0000\n"
 "X-Generator: Poedit 3.1.1\n"
 
-#: src/Common/LinuxKernel.vala:153
+#: src/Common/LinuxKernel.vala:155
 msgid "Distribution"
 msgstr "Distribution"
 
-#: src/Common/LinuxKernel.vala:168
+#: src/Common/LinuxKernel.vala:170
 msgid "Architecture"
 msgstr "Architektur"
 
-#: src/Common/LinuxKernel.vala:268 src/Gtk/MainWindow.vala:499
+#: src/Common/LinuxKernel.vala:270 src/Gtk/MainWindow.vala:505
 msgid "Running"
 msgstr "Läuft"
 
-#: src/Common/LinuxKernel.vala:269
+#: src/Common/LinuxKernel.vala:271
 msgid "Installed"
 msgstr "Installiert"
 
-#: src/Common/LinuxKernel.vala:270
+#: src/Common/LinuxKernel.vala:272
 msgid "Invalid"
 msgstr "Ungültig"
 
-#: src/Common/LinuxKernel.vala:309
+#: src/Common/LinuxKernel.vala:312
 msgid "loading cached pages"
 msgstr "Laden zwischengespeicherter seiten"
 
-#: src/Common/LinuxKernel.vala:335
+#: src/Common/LinuxKernel.vala:338
 msgid "queuing download"
 msgstr "warteschlangen download"
 
-#: src/Common/LinuxKernel.vala:348
+#: src/Common/LinuxKernel.vala:351
 msgid "downloading new pages"
 msgstr "downloaden neuer seiten"
 
-#: src/Common/LinuxKernel.vala:362
+#: src/Common/LinuxKernel.vala:365
 msgid "loading new pages"
 msgstr "laden neue seiten"
 
-#: src/Common/LinuxKernel.vala:377
+#: src/Common/LinuxKernel.vala:380
 msgid "Currently Running"
 msgstr "Bereits am Laufen"
 
-#: src/Common/LinuxKernel.vala:378
+#: src/Common/LinuxKernel.vala:381
 msgid "Oldest Installed"
 msgstr "Ältere Instatllieren"
 
-#: src/Common/LinuxKernel.vala:379
+#: src/Common/LinuxKernel.vala:382
 msgid "Newest Installed"
 msgstr "Neuster Installiert"
 
-#: src/Common/LinuxKernel.vala:380
+#: src/Common/LinuxKernel.vala:383
 msgid "Newest Available"
 msgstr "Neuer Verfügbar"
 
-#: src/Common/LinuxKernel.vala:381
+#: src/Common/LinuxKernel.vala:384
 msgid "Available Minor Update"
 msgstr "Kleines Update Verfügbar"
 
-#: src/Common/LinuxKernel.vala:382
+#: src/Common/LinuxKernel.vala:385
 msgid "Available Major Update"
 msgstr "Haupt Update Verfügbar"
 
-#: src/Common/LinuxKernel.vala:418
+#: src/Common/LinuxKernel.vala:422
 msgid "OK"
 msgstr "OK"
 
-#: src/Common/LinuxKernel.vala:421
+#: src/Common/LinuxKernel.vala:425
 msgid "FAILED"
 msgstr "FEHLGESCHLAGEN"
 
-#: src/Common/LinuxKernel.vala:840
+#: src/Common/LinuxKernel.vala:844
 msgid "Packages Available"
 msgstr "Verfügbare Pakete"
 
-#: src/Common/LinuxKernel.vala:847
+#: src/Common/LinuxKernel.vala:851
 msgid "Packages Installed"
 msgstr "Installierte Pakete"
 
-#: src/Common/LinuxKernel.vala:853 src/Console/AppConsole.vala:70
-#: src/Gtk/MainWindow.vala:200
+#: src/Common/LinuxKernel.vala:857 src/Console/AppConsole.vala:70
+#: src/Gtk/MainWindow.vala:201
 msgid "Notes"
 msgstr "Notizen"
 
-#: src/Common/LinuxKernel.vala:859
+#: src/Common/LinuxKernel.vala:863
 msgid "Locked"
 msgstr "Gesperrt"
 
-#: src/Common/LinuxKernel.vala:860
+#: src/Common/LinuxKernel.vala:864
 msgid "removal"
 msgstr "entfernung"
 
-#: src/Common/LinuxKernel.vala:860
+#: src/Common/LinuxKernel.vala:864
 msgid "installation"
 msgstr "installation"
 
-#: src/Common/LinuxKernel.vala:861
+#: src/Common/LinuxKernel.vala:865
 msgid "prevented"
 msgstr "Verhindert"
 
-#: src/Common/LinuxKernel.vala:876 src/Common/LinuxKernel.vala:1018
+#: src/Common/LinuxKernel.vala:880 src/Common/LinuxKernel.vala:1022
 msgid "not found"
 msgstr "nicht gefunden"
 
-#: src/Common/LinuxKernel.vala:903
+#: src/Common/LinuxKernel.vala:907
 msgid "needs update"
 msgstr "neustes update"
 
-#: src/Common/LinuxKernel.vala:990
+#: src/Common/LinuxKernel.vala:994
 msgid "Available Kernels"
 msgstr "Verfügbare Kernel"
 
-#: src/Common/LinuxKernel.vala:1018 src/Gtk/MainWindow.vala:149
+#: src/Common/LinuxKernel.vala:1022 src/Gtk/MainWindow.vala:150
 msgid "Kernel"
 msgstr "Kernel"
 
-#: src/Common/LinuxKernel.vala:1033
+#: src/Common/LinuxKernel.vala:1037
 msgid "checksums enabled"
 msgstr "checksum ektiviert"
 
-#: src/Common/LinuxKernel.vala:1068
+#: src/Common/LinuxKernel.vala:1072
 #, c-format
 msgid "Downloading %s"
 msgstr "Wird Heruntergeladen %s"
 
-#: src/Common/LinuxKernel.vala:1085
+#: src/Common/LinuxKernel.vala:1089
 #, c-format
 msgid "Incomplete download: %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1095
+#: src/Common/LinuxKernel.vala:1099
 #, c-format
 msgid "No checksum for %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1098
+#: src/Common/LinuxKernel.vala:1102
 #, c-format
 msgid "Checksum mismatch: %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1118
+#: src/Common/LinuxKernel.vala:1122
 msgid "Lock/Unlock: no kernels specified"
 msgstr "Sperren/Entsperren: kein kernel ausgewählt"
 
-#: src/Common/LinuxKernel.vala:1120
+#: src/Common/LinuxKernel.vala:1124
 msgid "lock"
 msgstr "sperren"
 
-#: src/Common/LinuxKernel.vala:1121
+#: src/Common/LinuxKernel.vala:1125
 msgid "unlock"
 msgstr "entsperrt"
 
-#: src/Common/LinuxKernel.vala:1126
+#: src/Common/LinuxKernel.vala:1130
 msgid "ok"
 msgstr "ok"
 
-#: src/Common/LinuxKernel.vala:1126
+#: src/Common/LinuxKernel.vala:1130
 msgid "failed"
 msgstr "fehlgeschlagen"
 
-#: src/Common/LinuxKernel.vala:1138
+#: src/Common/LinuxKernel.vala:1142
 msgid "Download: no downloadable kernels specified"
 msgstr "Herunterladen: keine herunterladbaren kernel angegeben"
 
-#: src/Common/LinuxKernel.vala:1159
+#: src/Common/LinuxKernel.vala:1163
 #, c-format
 msgid "%s is already installed"
 msgstr "%s ist bereits installiert"
 
-#: src/Common/LinuxKernel.vala:1164 src/Common/LinuxKernel.vala:1212
-#: src/Common/LinuxKernel.vala:1256
+#: src/Common/LinuxKernel.vala:1168 src/Common/LinuxKernel.vala:1216
+#: src/Common/LinuxKernel.vala:1260
 #, c-format
 msgid "%s is locked"
 msgstr "%s ist gesperrt"
 
-#: src/Common/LinuxKernel.vala:1169
+#: src/Common/LinuxKernel.vala:1173
 #, c-format
 msgid "%s is invalid"
 msgstr "%s ist ungültig"
 
-#: src/Common/LinuxKernel.vala:1174
+#: src/Common/LinuxKernel.vala:1178
 #, c-format
 msgid "%s download failed"
 msgstr "%s Herunterladen fehlgeschlagen"
 
-#: src/Common/LinuxKernel.vala:1178
+#: src/Common/LinuxKernel.vala:1182
 #, c-format
 msgid "Installing %s"
 msgstr "Installiert %s"
 
-#: src/Common/LinuxKernel.vala:1182
+#: src/Common/LinuxKernel.vala:1186
 msgid "Install: no installable kernels specified"
 msgstr "Installieren: keine installierbaren kernel angegeben"
 
-#: src/Common/LinuxKernel.vala:1207 src/Common/LinuxKernel.vala:1248
+#: src/Common/LinuxKernel.vala:1211 src/Common/LinuxKernel.vala:1252
 #, c-format
 msgid "%s is running"
 msgstr "%s ist am laufen"
 
-#: src/Common/LinuxKernel.vala:1216
+#: src/Common/LinuxKernel.vala:1220
 #, c-format
 msgid "Uninstalling %s"
 msgstr "Deinstalliert %s"
 
-#: src/Common/LinuxKernel.vala:1219
+#: src/Common/LinuxKernel.vala:1223
 msgid "found"
 msgstr "gefunden"
 
-#: src/Common/LinuxKernel.vala:1223
+#: src/Common/LinuxKernel.vala:1227
 msgid "Uninstall: no uninstallable packages found"
 msgstr "Deinstallieren: keine deinstallierbaren pakete gefunden"
 
-#: src/Common/LinuxKernel.vala:1252
+#: src/Common/LinuxKernel.vala:1256
 #, c-format
 msgid "%s is the highest installed version"
 msgstr "%s ist die höchst installierte version"
 
-#: src/Common/LinuxKernel.vala:1264
+#: src/Common/LinuxKernel.vala:1268
 msgid "Could not find running kernel in list"
 msgstr "Konnte keinen laufenden kernel in der liste finden"
 
-#: src/Common/LinuxKernel.vala:1269
+#: src/Common/LinuxKernel.vala:1273
 msgid "No old kernels to uninstall"
 msgstr "Keine älter kernel zum deinstallieren"
 
-#: src/Common/LinuxKernel.vala:1282
+#: src/Common/LinuxKernel.vala:1286
 msgid "No updates"
 msgstr "Keine updates"
 
@@ -306,7 +306,7 @@ msgstr "Die webseite kann nicht erreicht werden"
 msgid "!!! Error running %s"
 msgstr "!!! Fehler beim ausführen %s"
 
-#: src/lib/l_exec.vala:9 src/Gtk/MainWindow.vala:344
+#: src/lib/l_exec.vala:9 src/Gtk/MainWindow.vala:345
 msgid "Unable to launch"
 msgstr "Start nicht möglich"
 
@@ -558,7 +558,7 @@ msgstr "Kernel %s Verfügbar"
 msgid "Show"
 msgstr "Zeigen"
 
-#: src/Console/AppConsole.vala:415 src/Gtk/MainWindow.vala:328
+#: src/Console/AppConsole.vala:415 src/Gtk/MainWindow.vala:329
 msgid "Install"
 msgstr "Installieren"
 
@@ -570,27 +570,27 @@ msgstr "Zuvor gemeldet"
 msgid "Unknown option"
 msgstr "Unbekannte option"
 
-#: src/Gtk/MainWindow.vala:172
+#: src/Gtk/MainWindow.vala:173
 msgid "Lock"
 msgstr "Sperren"
 
-#: src/Gtk/MainWindow.vala:189
+#: src/Gtk/MainWindow.vala:190
 msgid "Status"
 msgstr "Status"
 
-#: src/Gtk/MainWindow.vala:333
+#: src/Gtk/MainWindow.vala:334
 msgid "Uninstall"
 msgstr "Deinstallieren"
 
-#: src/Gtk/MainWindow.vala:339
+#: src/Gtk/MainWindow.vala:340
 msgid "Changelog, build status, etc"
 msgstr "Änderungsprotokoll, bauen status, usw"
 
-#: src/Gtk/MainWindow.vala:348
+#: src/Gtk/MainWindow.vala:349
 msgid "Uninstall Old"
 msgstr "Alte Deinstallieren"
 
-#: src/Gtk/MainWindow.vala:349
+#: src/Gtk/MainWindow.vala:350
 msgid ""
 "Uninstall everything except:\n"
 "* the highest installed version\n"
@@ -602,11 +602,11 @@ msgstr ""
 "* der aktuell laufende Kernel\n"
 "* alle Kernel, die gesperrt sind"
 
-#: src/Gtk/MainWindow.vala:354
+#: src/Gtk/MainWindow.vala:355
 msgid "Reload"
 msgstr "Neuladen"
 
-#: src/Gtk/MainWindow.vala:355
+#: src/Gtk/MainWindow.vala:356
 msgid ""
 "Delete and reload all cached kernel info\n"
 "(the same as \"mainline --delete-cache\")"
@@ -614,19 +614,19 @@ msgstr ""
 "Alle zwischengespeicherten kernel informationen löschen und neu laden\n"
 "(das gleiche wie \"mainline --delete-cache\")"
 
-#: src/Gtk/MainWindow.vala:360
+#: src/Gtk/MainWindow.vala:361
 msgid "Settings"
 msgstr "Einstellungen"
 
-#: src/Gtk/MainWindow.vala:365
+#: src/Gtk/MainWindow.vala:366
 msgid "About"
 msgstr "Über"
 
-#: src/Gtk/MainWindow.vala:370
+#: src/Gtk/MainWindow.vala:371
 msgid "Exit"
 msgstr "Ausgang"
 
-#: src/Gtk/MainWindow.vala:431
+#: src/Gtk/MainWindow.vala:432
 msgid ""
 "A tool for installing kernel packages\n"
 "from the Ubuntu Mainline Kernels PPA"
@@ -634,11 +634,11 @@ msgstr ""
 "Ein werkzeug zum installieren von kernel paketen\n"
 "aus dem Ubuntu Mainline Kernels PPA"
 
-#: src/Gtk/MainWindow.vala:444
+#: src/Gtk/MainWindow.vala:446
 msgid "Updating Kernels..."
 msgstr "Kernel Werden Aktualisiert... "
 
-#: src/Gtk/MainWindow.vala:502
+#: src/Gtk/MainWindow.vala:508
 msgid "available"
 msgstr "verfügbar"
 

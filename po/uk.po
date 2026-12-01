@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainline\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:08-0500\n"
+"POT-Creation-Date: 2026-11-30 21:28-0500\n"
 "PO-Revision-Date: 2019-07-25 11:00+0300\n"
 "Last-Translator: Serhii Golovko <cappelikan@gmail.com>\n"
 "Language-Team: Ukranian\n"
@@ -13,229 +13,229 @@ msgstr ""
 "X-Launchpad-Export-Date: 2016-12-13 11:48+0000\n"
 "X-Generator: Poedit 2.2.1\n"
 
-#: src/Common/LinuxKernel.vala:153
+#: src/Common/LinuxKernel.vala:155
 msgid "Distribution"
 msgstr "Дистрибутив"
 
-#: src/Common/LinuxKernel.vala:168
+#: src/Common/LinuxKernel.vala:170
 msgid "Architecture"
 msgstr "Системна архитектура"
 
-#: src/Common/LinuxKernel.vala:268 src/Gtk/MainWindow.vala:499
+#: src/Common/LinuxKernel.vala:270 src/Gtk/MainWindow.vala:505
 msgid "Running"
 msgstr "Використовується"
 
-#: src/Common/LinuxKernel.vala:269
+#: src/Common/LinuxKernel.vala:271
 msgid "Installed"
 msgstr "Встановлено"
 
-#: src/Common/LinuxKernel.vala:270
+#: src/Common/LinuxKernel.vala:272
 msgid "Invalid"
 msgstr "Недійсний"
 
-#: src/Common/LinuxKernel.vala:309
+#: src/Common/LinuxKernel.vala:312
 msgid "loading cached pages"
 msgstr "завантаження кешованих сторінок"
 
-#: src/Common/LinuxKernel.vala:335
+#: src/Common/LinuxKernel.vala:338
 msgid "queuing download"
 msgstr "Черга завантаження"
 
-#: src/Common/LinuxKernel.vala:348
+#: src/Common/LinuxKernel.vala:351
 msgid "downloading new pages"
 msgstr "скачування нових сторінок"
 
-#: src/Common/LinuxKernel.vala:362
+#: src/Common/LinuxKernel.vala:365
 msgid "loading new pages"
 msgstr "завантаження нових сторінок"
 
-#: src/Common/LinuxKernel.vala:377
+#: src/Common/LinuxKernel.vala:380
 msgid "Currently Running"
 msgstr "Зараз Працює"
 
-#: src/Common/LinuxKernel.vala:378
+#: src/Common/LinuxKernel.vala:381
 msgid "Oldest Installed"
 msgstr "Найстаріший Встановлений"
 
-#: src/Common/LinuxKernel.vala:379
+#: src/Common/LinuxKernel.vala:382
 msgid "Newest Installed"
 msgstr "Останній Встановлений"
 
-#: src/Common/LinuxKernel.vala:380
+#: src/Common/LinuxKernel.vala:383
 msgid "Newest Available"
 msgstr "Найновіший Доступний"
 
-#: src/Common/LinuxKernel.vala:381
+#: src/Common/LinuxKernel.vala:384
 msgid "Available Minor Update"
 msgstr "Доступне Незначне Оновлення"
 
-#: src/Common/LinuxKernel.vala:382
+#: src/Common/LinuxKernel.vala:385
 msgid "Available Major Update"
 msgstr "Доступне Велике Оновлення"
 
-#: src/Common/LinuxKernel.vala:418
+#: src/Common/LinuxKernel.vala:422
 msgid "OK"
 msgstr "Добре"
 
-#: src/Common/LinuxKernel.vala:421
+#: src/Common/LinuxKernel.vala:425
 msgid "FAILED"
 msgstr "НЕ ВДАЛОСЯ"
 
-#: src/Common/LinuxKernel.vala:840
+#: src/Common/LinuxKernel.vala:844
 msgid "Packages Available"
 msgstr "Доступні пакети"
 
-#: src/Common/LinuxKernel.vala:847
+#: src/Common/LinuxKernel.vala:851
 msgid "Packages Installed"
 msgstr "Встановлені пакети"
 
-#: src/Common/LinuxKernel.vala:853 src/Console/AppConsole.vala:70
-#: src/Gtk/MainWindow.vala:200
+#: src/Common/LinuxKernel.vala:857 src/Console/AppConsole.vala:70
+#: src/Gtk/MainWindow.vala:201
 msgid "Notes"
 msgstr "Нотатки"
 
-#: src/Common/LinuxKernel.vala:859
+#: src/Common/LinuxKernel.vala:863
 msgid "Locked"
 msgstr "Заблокований"
 
-#: src/Common/LinuxKernel.vala:860
+#: src/Common/LinuxKernel.vala:864
 msgid "removal"
 msgstr "видалення"
 
-#: src/Common/LinuxKernel.vala:860
+#: src/Common/LinuxKernel.vala:864
 msgid "installation"
 msgstr "Установка"
 
-#: src/Common/LinuxKernel.vala:861
+#: src/Common/LinuxKernel.vala:865
 msgid "prevented"
 msgstr "запобігти"
 
-#: src/Common/LinuxKernel.vala:876 src/Common/LinuxKernel.vala:1018
+#: src/Common/LinuxKernel.vala:880 src/Common/LinuxKernel.vala:1022
 msgid "not found"
 msgstr "не знайдено"
 
-#: src/Common/LinuxKernel.vala:903
+#: src/Common/LinuxKernel.vala:907
 msgid "needs update"
 msgstr "потребує оновлення"
 
-#: src/Common/LinuxKernel.vala:990
+#: src/Common/LinuxKernel.vala:994
 msgid "Available Kernels"
 msgstr "Доступні ядра"
 
-#: src/Common/LinuxKernel.vala:1018 src/Gtk/MainWindow.vala:149
+#: src/Common/LinuxKernel.vala:1022 src/Gtk/MainWindow.vala:150
 msgid "Kernel"
 msgstr "Ядро"
 
-#: src/Common/LinuxKernel.vala:1033
+#: src/Common/LinuxKernel.vala:1037
 msgid "checksums enabled"
 msgstr "контрольні суми ввімкнено"
 
-#: src/Common/LinuxKernel.vala:1068
+#: src/Common/LinuxKernel.vala:1072
 #, c-format
 msgid "Downloading %s"
 msgstr "Завантаження %s"
 
-#: src/Common/LinuxKernel.vala:1085
+#: src/Common/LinuxKernel.vala:1089
 #, c-format
 msgid "Incomplete download: %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1095
+#: src/Common/LinuxKernel.vala:1099
 #, c-format
 msgid "No checksum for %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1098
+#: src/Common/LinuxKernel.vala:1102
 #, c-format
 msgid "Checksum mismatch: %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1118
+#: src/Common/LinuxKernel.vala:1122
 msgid "Lock/Unlock: no kernels specified"
 msgstr "Блокування/розблокування: ядра не вказано"
 
-#: src/Common/LinuxKernel.vala:1120
+#: src/Common/LinuxKernel.vala:1124
 msgid "lock"
 msgstr "блокування"
 
-#: src/Common/LinuxKernel.vala:1121
+#: src/Common/LinuxKernel.vala:1125
 msgid "unlock"
 msgstr "розблокування"
 
-#: src/Common/LinuxKernel.vala:1126
+#: src/Common/LinuxKernel.vala:1130
 msgid "ok"
 msgstr "добре"
 
-#: src/Common/LinuxKernel.vala:1126
+#: src/Common/LinuxKernel.vala:1130
 msgid "failed"
 msgstr "не вдалося"
 
-#: src/Common/LinuxKernel.vala:1138
+#: src/Common/LinuxKernel.vala:1142
 msgid "Download: no downloadable kernels specified"
 msgstr "Завантажити: ядра для завантаження не вказано"
 
-#: src/Common/LinuxKernel.vala:1159
+#: src/Common/LinuxKernel.vala:1163
 #, c-format
 msgid "%s is already installed"
 msgstr "%s уже встановлено"
 
-#: src/Common/LinuxKernel.vala:1164 src/Common/LinuxKernel.vala:1212
-#: src/Common/LinuxKernel.vala:1256
+#: src/Common/LinuxKernel.vala:1168 src/Common/LinuxKernel.vala:1216
+#: src/Common/LinuxKernel.vala:1260
 #, c-format
 msgid "%s is locked"
 msgstr "%s заблоковано"
 
-#: src/Common/LinuxKernel.vala:1169
+#: src/Common/LinuxKernel.vala:1173
 #, c-format
 msgid "%s is invalid"
 msgstr "%s недійсний"
 
-#: src/Common/LinuxKernel.vala:1174
+#: src/Common/LinuxKernel.vala:1178
 #, c-format
 msgid "%s download failed"
 msgstr "%s не вдалося завантажити"
 
-#: src/Common/LinuxKernel.vala:1178
+#: src/Common/LinuxKernel.vala:1182
 #, c-format
 msgid "Installing %s"
 msgstr "Встановлення %s"
 
-#: src/Common/LinuxKernel.vala:1182
+#: src/Common/LinuxKernel.vala:1186
 msgid "Install: no installable kernels specified"
 msgstr "Встановити: ядра які можна встановити не вказано"
 
-#: src/Common/LinuxKernel.vala:1207 src/Common/LinuxKernel.vala:1248
+#: src/Common/LinuxKernel.vala:1211 src/Common/LinuxKernel.vala:1252
 #, c-format
 msgid "%s is running"
 msgstr "%s працює"
 
-#: src/Common/LinuxKernel.vala:1216
+#: src/Common/LinuxKernel.vala:1220
 #, c-format
 msgid "Uninstalling %s"
 msgstr "Деінсталяція %s"
 
-#: src/Common/LinuxKernel.vala:1219
+#: src/Common/LinuxKernel.vala:1223
 msgid "found"
 msgstr "знайдено"
 
-#: src/Common/LinuxKernel.vala:1223
+#: src/Common/LinuxKernel.vala:1227
 msgid "Uninstall: no uninstallable packages found"
 msgstr "Видалити: пакетів, які можна видалити, не знайдено"
 
-#: src/Common/LinuxKernel.vala:1252
+#: src/Common/LinuxKernel.vala:1256
 #, c-format
 msgid "%s is the highest installed version"
 msgstr "%s є найвищою встановленою версією"
 
-#: src/Common/LinuxKernel.vala:1264
+#: src/Common/LinuxKernel.vala:1268
 msgid "Could not find running kernel in list"
 msgstr "Не вдалося знайти запущене ядро у списку!"
 
-#: src/Common/LinuxKernel.vala:1269
+#: src/Common/LinuxKernel.vala:1273
 msgid "No old kernels to uninstall"
 msgstr "Немає старих ядер для видалення"
 
-#: src/Common/LinuxKernel.vala:1282
+#: src/Common/LinuxKernel.vala:1286
 msgid "No updates"
 msgstr "Жодних оновлень"
 
@@ -306,7 +306,7 @@ msgstr "Не вдається дістатися до сайту"
 msgid "!!! Error running %s"
 msgstr "!!! Помилка запуску %s"
 
-#: src/lib/l_exec.vala:9 src/Gtk/MainWindow.vala:344
+#: src/lib/l_exec.vala:9 src/Gtk/MainWindow.vala:345
 msgid "Unable to launch"
 msgstr "Неможливо запустити"
 
@@ -559,7 +559,7 @@ msgstr "Ядро %s Доступне"
 msgid "Show"
 msgstr "Показати"
 
-#: src/Console/AppConsole.vala:415 src/Gtk/MainWindow.vala:328
+#: src/Console/AppConsole.vala:415 src/Gtk/MainWindow.vala:329
 msgid "Install"
 msgstr "Встановити"
 
@@ -571,27 +571,27 @@ msgstr "Попередньо повідомлено"
 msgid "Unknown option"
 msgstr "Невідомий варіант"
 
-#: src/Gtk/MainWindow.vala:172
+#: src/Gtk/MainWindow.vala:173
 msgid "Lock"
 msgstr "Блокування"
 
-#: src/Gtk/MainWindow.vala:189
+#: src/Gtk/MainWindow.vala:190
 msgid "Status"
 msgstr "Стан"
 
-#: src/Gtk/MainWindow.vala:333
+#: src/Gtk/MainWindow.vala:334
 msgid "Uninstall"
 msgstr "Видалити"
 
-#: src/Gtk/MainWindow.vala:339
+#: src/Gtk/MainWindow.vala:340
 msgid "Changelog, build status, etc"
 msgstr "Журнал змін, статус збірки тощо"
 
-#: src/Gtk/MainWindow.vala:348
+#: src/Gtk/MainWindow.vala:349
 msgid "Uninstall Old"
 msgstr "Видалити старе"
 
-#: src/Gtk/MainWindow.vala:349
+#: src/Gtk/MainWindow.vala:350
 msgid ""
 "Uninstall everything except:\n"
 "* the highest installed version\n"
@@ -603,11 +603,11 @@ msgstr ""
 "* Наразі запущене ядро\n"
 "* будь-які заблоковані ядра"
 
-#: src/Gtk/MainWindow.vala:354
+#: src/Gtk/MainWindow.vala:355
 msgid "Reload"
 msgstr "Перезавантажити"
 
-#: src/Gtk/MainWindow.vala:355
+#: src/Gtk/MainWindow.vala:356
 msgid ""
 "Delete and reload all cached kernel info\n"
 "(the same as \"mainline --delete-cache\")"
@@ -615,19 +615,19 @@ msgstr ""
 "Видаліть і перезавантажте всю кешовану інформацію про ядро\n"
 "(те саме, що \"mainline --delete-cache\")"
 
-#: src/Gtk/MainWindow.vala:360
+#: src/Gtk/MainWindow.vala:361
 msgid "Settings"
 msgstr "Налаштування"
 
-#: src/Gtk/MainWindow.vala:365
+#: src/Gtk/MainWindow.vala:366
 msgid "About"
 msgstr "Про программу"
 
-#: src/Gtk/MainWindow.vala:370
+#: src/Gtk/MainWindow.vala:371
 msgid "Exit"
 msgstr "Вихід"
 
-#: src/Gtk/MainWindow.vala:431
+#: src/Gtk/MainWindow.vala:432
 msgid ""
 "A tool for installing kernel packages\n"
 "from the Ubuntu Mainline Kernels PPA"
@@ -635,11 +635,11 @@ msgstr ""
 "Інструмент для встановлення пакетів ядра\n"
 "з Ubuntu Mainline Kernels PPA"
 
-#: src/Gtk/MainWindow.vala:444
+#: src/Gtk/MainWindow.vala:446
 msgid "Updating Kernels..."
 msgstr "Оновлення ядер..."
 
-#: src/Gtk/MainWindow.vala:502
+#: src/Gtk/MainWindow.vala:508
 msgid "available"
 msgstr "доступний"
 

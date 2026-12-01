@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainline\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:08-0500\n"
+"POT-Creation-Date: 2026-11-30 21:28-0500\n"
 "PO-Revision-Date: 2024-01-05 13:29+0300\n"
 "Last-Translator: Sabri Ünal <libreajans@gmail.com>\n"
 "Language-Team: Turkish\n"
@@ -13,229 +13,229 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: src/Common/LinuxKernel.vala:153
+#: src/Common/LinuxKernel.vala:155
 msgid "Distribution"
 msgstr "Dağıtım"
 
-#: src/Common/LinuxKernel.vala:168
+#: src/Common/LinuxKernel.vala:170
 msgid "Architecture"
 msgstr "Sistem mimarisi"
 
-#: src/Common/LinuxKernel.vala:268 src/Gtk/MainWindow.vala:499
+#: src/Common/LinuxKernel.vala:270 src/Gtk/MainWindow.vala:505
 msgid "Running"
 msgstr "Çalışıyor"
 
-#: src/Common/LinuxKernel.vala:269
+#: src/Common/LinuxKernel.vala:271
 msgid "Installed"
 msgstr "Kurulu"
 
-#: src/Common/LinuxKernel.vala:270
+#: src/Common/LinuxKernel.vala:272
 msgid "Invalid"
 msgstr "Geçersiz"
 
-#: src/Common/LinuxKernel.vala:309
+#: src/Common/LinuxKernel.vala:312
 msgid "loading cached pages"
 msgstr "önbelleklenmiş sayfalar yükleniyor"
 
-#: src/Common/LinuxKernel.vala:335
+#: src/Common/LinuxKernel.vala:338
 msgid "queuing download"
 msgstr "kuyruğa alma indirme"
 
-#: src/Common/LinuxKernel.vala:348
+#: src/Common/LinuxKernel.vala:351
 msgid "downloading new pages"
 msgstr "yeni sayfalar indiriliyor"
 
-#: src/Common/LinuxKernel.vala:362
+#: src/Common/LinuxKernel.vala:365
 msgid "loading new pages"
 msgstr "yeni sayfalar yükleniyor"
 
-#: src/Common/LinuxKernel.vala:377
+#: src/Common/LinuxKernel.vala:380
 msgid "Currently Running"
 msgstr "Şu Anda Çalışıyor"
 
-#: src/Common/LinuxKernel.vala:378
+#: src/Common/LinuxKernel.vala:381
 msgid "Oldest Installed"
 msgstr "En Eski Kurulu"
 
-#: src/Common/LinuxKernel.vala:379
+#: src/Common/LinuxKernel.vala:382
 msgid "Newest Installed"
 msgstr "En Yeni Kurulu"
 
-#: src/Common/LinuxKernel.vala:380
+#: src/Common/LinuxKernel.vala:383
 msgid "Newest Available"
 msgstr "En Yeni Kullanılabilir"
 
-#: src/Common/LinuxKernel.vala:381
+#: src/Common/LinuxKernel.vala:384
 msgid "Available Minor Update"
 msgstr "Küçük Güncelleme Var"
 
-#: src/Common/LinuxKernel.vala:382
+#: src/Common/LinuxKernel.vala:385
 msgid "Available Major Update"
 msgstr "Büyük Güncelleme Var"
 
-#: src/Common/LinuxKernel.vala:418
+#: src/Common/LinuxKernel.vala:422
 msgid "OK"
 msgstr "Tamam"
 
-#: src/Common/LinuxKernel.vala:421
+#: src/Common/LinuxKernel.vala:425
 msgid "FAILED"
 msgstr "BAŞARISIZ"
 
-#: src/Common/LinuxKernel.vala:840
+#: src/Common/LinuxKernel.vala:844
 msgid "Packages Available"
 msgstr "Kullanılabilir Paketler"
 
-#: src/Common/LinuxKernel.vala:847
+#: src/Common/LinuxKernel.vala:851
 msgid "Packages Installed"
 msgstr "Kurulu Paketler"
 
-#: src/Common/LinuxKernel.vala:853 src/Console/AppConsole.vala:70
-#: src/Gtk/MainWindow.vala:200
+#: src/Common/LinuxKernel.vala:857 src/Console/AppConsole.vala:70
+#: src/Gtk/MainWindow.vala:201
 msgid "Notes"
 msgstr "Notlar"
 
-#: src/Common/LinuxKernel.vala:859
+#: src/Common/LinuxKernel.vala:863
 msgid "Locked"
 msgstr "Kilitli"
 
-#: src/Common/LinuxKernel.vala:860
+#: src/Common/LinuxKernel.vala:864
 msgid "removal"
 msgstr "kaldırma"
 
-#: src/Common/LinuxKernel.vala:860
+#: src/Common/LinuxKernel.vala:864
 msgid "installation"
 msgstr "kurulum"
 
-#: src/Common/LinuxKernel.vala:861
+#: src/Common/LinuxKernel.vala:865
 msgid "prevented"
 msgstr "önlendi"
 
-#: src/Common/LinuxKernel.vala:876 src/Common/LinuxKernel.vala:1018
+#: src/Common/LinuxKernel.vala:880 src/Common/LinuxKernel.vala:1022
 msgid "not found"
 msgstr "bulunamadı"
 
-#: src/Common/LinuxKernel.vala:903
+#: src/Common/LinuxKernel.vala:907
 msgid "needs update"
 msgstr "güncellemeye ihtiyacı var"
 
-#: src/Common/LinuxKernel.vala:990
+#: src/Common/LinuxKernel.vala:994
 msgid "Available Kernels"
 msgstr "Kullanılabilir Çekirdekler"
 
-#: src/Common/LinuxKernel.vala:1018 src/Gtk/MainWindow.vala:149
+#: src/Common/LinuxKernel.vala:1022 src/Gtk/MainWindow.vala:150
 msgid "Kernel"
 msgstr "Çekirdek"
 
-#: src/Common/LinuxKernel.vala:1033
+#: src/Common/LinuxKernel.vala:1037
 msgid "checksums enabled"
 msgstr "sağlama toplamları etkinleştirildi"
 
-#: src/Common/LinuxKernel.vala:1068
+#: src/Common/LinuxKernel.vala:1072
 #, c-format
 msgid "Downloading %s"
 msgstr "%s indiriliyor"
 
-#: src/Common/LinuxKernel.vala:1085
+#: src/Common/LinuxKernel.vala:1089
 #, c-format
 msgid "Incomplete download: %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1095
+#: src/Common/LinuxKernel.vala:1099
 #, c-format
 msgid "No checksum for %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1098
+#: src/Common/LinuxKernel.vala:1102
 #, c-format
 msgid "Checksum mismatch: %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1118
+#: src/Common/LinuxKernel.vala:1122
 msgid "Lock/Unlock: no kernels specified"
 msgstr "Kilitle/Kilidi Aç: çekirdek belirtilmemiş"
 
-#: src/Common/LinuxKernel.vala:1120
+#: src/Common/LinuxKernel.vala:1124
 msgid "lock"
 msgstr "kilitle"
 
-#: src/Common/LinuxKernel.vala:1121
+#: src/Common/LinuxKernel.vala:1125
 msgid "unlock"
 msgstr "kilidi aç"
 
-#: src/Common/LinuxKernel.vala:1126
+#: src/Common/LinuxKernel.vala:1130
 msgid "ok"
 msgstr "tamam"
 
-#: src/Common/LinuxKernel.vala:1126
+#: src/Common/LinuxKernel.vala:1130
 msgid "failed"
 msgstr "başarısız"
 
-#: src/Common/LinuxKernel.vala:1138
+#: src/Common/LinuxKernel.vala:1142
 msgid "Download: no downloadable kernels specified"
 msgstr "İndir: indirilebilir çekirdek belirtilmedi"
 
-#: src/Common/LinuxKernel.vala:1159
+#: src/Common/LinuxKernel.vala:1163
 #, c-format
 msgid "%s is already installed"
 msgstr "%s zaten kurulu"
 
-#: src/Common/LinuxKernel.vala:1164 src/Common/LinuxKernel.vala:1212
-#: src/Common/LinuxKernel.vala:1256
+#: src/Common/LinuxKernel.vala:1168 src/Common/LinuxKernel.vala:1216
+#: src/Common/LinuxKernel.vala:1260
 #, c-format
 msgid "%s is locked"
 msgstr "%s kilitli"
 
-#: src/Common/LinuxKernel.vala:1169
+#: src/Common/LinuxKernel.vala:1173
 #, c-format
 msgid "%s is invalid"
 msgstr "%s geçersiz"
 
-#: src/Common/LinuxKernel.vala:1174
+#: src/Common/LinuxKernel.vala:1178
 #, c-format
 msgid "%s download failed"
 msgstr "%s indirilemedi"
 
-#: src/Common/LinuxKernel.vala:1178
+#: src/Common/LinuxKernel.vala:1182
 #, c-format
 msgid "Installing %s"
 msgstr "%s kuruluyor"
 
-#: src/Common/LinuxKernel.vala:1182
+#: src/Common/LinuxKernel.vala:1186
 msgid "Install: no installable kernels specified"
 msgstr "Kur: kurulabilir çekirdek belirtilmedi"
 
-#: src/Common/LinuxKernel.vala:1207 src/Common/LinuxKernel.vala:1248
+#: src/Common/LinuxKernel.vala:1211 src/Common/LinuxKernel.vala:1252
 #, c-format
 msgid "%s is running"
 msgstr "%s çalışıyor"
 
-#: src/Common/LinuxKernel.vala:1216
+#: src/Common/LinuxKernel.vala:1220
 #, c-format
 msgid "Uninstalling %s"
 msgstr "%s kaldırılıyor"
 
-#: src/Common/LinuxKernel.vala:1219
+#: src/Common/LinuxKernel.vala:1223
 msgid "found"
 msgstr "bulundu"
 
-#: src/Common/LinuxKernel.vala:1223
+#: src/Common/LinuxKernel.vala:1227
 msgid "Uninstall: no uninstallable packages found"
 msgstr "Kaldır: kaldırılabilir paket bulunamadı"
 
-#: src/Common/LinuxKernel.vala:1252
+#: src/Common/LinuxKernel.vala:1256
 #, c-format
 msgid "%s is the highest installed version"
 msgstr "%s en yüksek kurulu sürümdür"
 
-#: src/Common/LinuxKernel.vala:1264
+#: src/Common/LinuxKernel.vala:1268
 msgid "Could not find running kernel in list"
 msgstr "Listede çalışan çekirdek bulunamadı"
 
-#: src/Common/LinuxKernel.vala:1269
+#: src/Common/LinuxKernel.vala:1273
 msgid "No old kernels to uninstall"
 msgstr "Kaldırılacak eski çekirdek yok"
 
-#: src/Common/LinuxKernel.vala:1282
+#: src/Common/LinuxKernel.vala:1286
 msgid "No updates"
 msgstr "Güncelleme yok"
 
@@ -306,7 +306,7 @@ msgstr "Siteye ulaşılamıyor"
 msgid "!!! Error running %s"
 msgstr "!!! %s çalışırken hata"
 
-#: src/lib/l_exec.vala:9 src/Gtk/MainWindow.vala:344
+#: src/lib/l_exec.vala:9 src/Gtk/MainWindow.vala:345
 msgid "Unable to launch"
 msgstr "Başlatılamadı"
 
@@ -558,7 +558,7 @@ msgstr "Çekirdek %s Kullanılabilir"
 msgid "Show"
 msgstr "Göster"
 
-#: src/Console/AppConsole.vala:415 src/Gtk/MainWindow.vala:328
+#: src/Console/AppConsole.vala:415 src/Gtk/MainWindow.vala:329
 msgid "Install"
 msgstr "Kur"
 
@@ -570,27 +570,27 @@ msgstr "Daha önce bildirilmiş"
 msgid "Unknown option"
 msgstr "Bilinmeyen seçenek"
 
-#: src/Gtk/MainWindow.vala:172
+#: src/Gtk/MainWindow.vala:173
 msgid "Lock"
 msgstr "Kilitle"
 
-#: src/Gtk/MainWindow.vala:189
+#: src/Gtk/MainWindow.vala:190
 msgid "Status"
 msgstr "Durum"
 
-#: src/Gtk/MainWindow.vala:333
+#: src/Gtk/MainWindow.vala:334
 msgid "Uninstall"
 msgstr "Kaldır"
 
-#: src/Gtk/MainWindow.vala:339
+#: src/Gtk/MainWindow.vala:340
 msgid "Changelog, build status, etc"
 msgstr "Değişiklik günlüğü, derleme durumu vb."
 
-#: src/Gtk/MainWindow.vala:348
+#: src/Gtk/MainWindow.vala:349
 msgid "Uninstall Old"
 msgstr "Eskileri Kaldır"
 
-#: src/Gtk/MainWindow.vala:349
+#: src/Gtk/MainWindow.vala:350
 msgid ""
 "Uninstall everything except:\n"
 "* the highest installed version\n"
@@ -602,11 +602,11 @@ msgstr ""
 "* şu anda çalışan çekirdek\n"
 "* kilitli olan herhangi bir çekirdek"
 
-#: src/Gtk/MainWindow.vala:354
+#: src/Gtk/MainWindow.vala:355
 msgid "Reload"
 msgstr "Yeniden yükle"
 
-#: src/Gtk/MainWindow.vala:355
+#: src/Gtk/MainWindow.vala:356
 msgid ""
 "Delete and reload all cached kernel info\n"
 "(the same as \"mainline --delete-cache\")"
@@ -614,19 +614,19 @@ msgstr ""
 "Önbelleğe alınan tüm çekirdek bilgilerini sil ve yeniden indir\n"
 "(\"mainline --delete-cache\" ile aynı)"
 
-#: src/Gtk/MainWindow.vala:360
+#: src/Gtk/MainWindow.vala:361
 msgid "Settings"
 msgstr "Ayarlar"
 
-#: src/Gtk/MainWindow.vala:365
+#: src/Gtk/MainWindow.vala:366
 msgid "About"
 msgstr "Hakkında"
 
-#: src/Gtk/MainWindow.vala:370
+#: src/Gtk/MainWindow.vala:371
 msgid "Exit"
 msgstr "Çıkış"
 
-#: src/Gtk/MainWindow.vala:431
+#: src/Gtk/MainWindow.vala:432
 msgid ""
 "A tool for installing kernel packages\n"
 "from the Ubuntu Mainline Kernels PPA"
@@ -634,11 +634,11 @@ msgstr ""
 "Çekirdek paketlerini kurmak için bir araç\n"
 "Ubuntu Mainline Kernels PPA'sından"
 
-#: src/Gtk/MainWindow.vala:444
+#: src/Gtk/MainWindow.vala:446
 msgid "Updating Kernels..."
 msgstr "Çekirdekler Güncelleniyor..."
 
-#: src/Gtk/MainWindow.vala:502
+#: src/Gtk/MainWindow.vala:508
 msgid "available"
 msgstr "kullanılabilir"
 

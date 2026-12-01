@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainline\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:08-0500\n"
+"POT-Creation-Date: 2026-11-30 21:28-0500\n"
 "PO-Revision-Date: 2022-09-28 11:48+0900\n"
 "Last-Translator: Kevin Kim <root@hamonikr.org>\n"
 "Language-Team: Korean\n"
@@ -13,229 +13,229 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.0.1\n"
 
-#: src/Common/LinuxKernel.vala:153
+#: src/Common/LinuxKernel.vala:155
 msgid "Distribution"
 msgstr "배포판"
 
-#: src/Common/LinuxKernel.vala:168
+#: src/Common/LinuxKernel.vala:170
 msgid "Architecture"
 msgstr "아키텍처"
 
-#: src/Common/LinuxKernel.vala:268 src/Gtk/MainWindow.vala:499
+#: src/Common/LinuxKernel.vala:270 src/Gtk/MainWindow.vala:505
 msgid "Running"
 msgstr "구동 중"
 
-#: src/Common/LinuxKernel.vala:269
+#: src/Common/LinuxKernel.vala:271
 msgid "Installed"
 msgstr "설치 됨"
 
-#: src/Common/LinuxKernel.vala:270
+#: src/Common/LinuxKernel.vala:272
 msgid "Invalid"
 msgstr "사용할 수 없음"
 
-#: src/Common/LinuxKernel.vala:309
+#: src/Common/LinuxKernel.vala:312
 msgid "loading cached pages"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:335
+#: src/Common/LinuxKernel.vala:338
 msgid "queuing download"
 msgstr "대기열 다운로드"
 
-#: src/Common/LinuxKernel.vala:348
+#: src/Common/LinuxKernel.vala:351
 msgid "downloading new pages"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:362
+#: src/Common/LinuxKernel.vala:365
 msgid "loading new pages"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:377
+#: src/Common/LinuxKernel.vala:380
 msgid "Currently Running"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:378
+#: src/Common/LinuxKernel.vala:381
 msgid "Oldest Installed"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:379
+#: src/Common/LinuxKernel.vala:382
 msgid "Newest Installed"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:380
+#: src/Common/LinuxKernel.vala:383
 msgid "Newest Available"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:381
+#: src/Common/LinuxKernel.vala:384
 msgid "Available Minor Update"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:382
+#: src/Common/LinuxKernel.vala:385
 msgid "Available Major Update"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:418
+#: src/Common/LinuxKernel.vala:422
 msgid "OK"
 msgstr "확인"
 
-#: src/Common/LinuxKernel.vala:421
+#: src/Common/LinuxKernel.vala:425
 msgid "FAILED"
 msgstr "실패"
 
-#: src/Common/LinuxKernel.vala:840
+#: src/Common/LinuxKernel.vala:844
 msgid "Packages Available"
 msgstr "설치 가능한 패키지"
 
-#: src/Common/LinuxKernel.vala:847
+#: src/Common/LinuxKernel.vala:851
 msgid "Packages Installed"
 msgstr "설치된 패키지"
 
-#: src/Common/LinuxKernel.vala:853 src/Console/AppConsole.vala:70
-#: src/Gtk/MainWindow.vala:200
+#: src/Common/LinuxKernel.vala:857 src/Console/AppConsole.vala:70
+#: src/Gtk/MainWindow.vala:201
 msgid "Notes"
 msgstr "노트"
 
-#: src/Common/LinuxKernel.vala:859
+#: src/Common/LinuxKernel.vala:863
 msgid "Locked"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:860
+#: src/Common/LinuxKernel.vala:864
 msgid "removal"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:860
+#: src/Common/LinuxKernel.vala:864
 msgid "installation"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:861
+#: src/Common/LinuxKernel.vala:865
 msgid "prevented"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:876 src/Common/LinuxKernel.vala:1018
+#: src/Common/LinuxKernel.vala:880 src/Common/LinuxKernel.vala:1022
 msgid "not found"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:903
+#: src/Common/LinuxKernel.vala:907
 msgid "needs update"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:990
+#: src/Common/LinuxKernel.vala:994
 msgid "Available Kernels"
 msgstr "설치 가능한 커널"
 
-#: src/Common/LinuxKernel.vala:1018 src/Gtk/MainWindow.vala:149
+#: src/Common/LinuxKernel.vala:1022 src/Gtk/MainWindow.vala:150
 msgid "Kernel"
 msgstr "커널"
 
-#: src/Common/LinuxKernel.vala:1033
+#: src/Common/LinuxKernel.vala:1037
 msgid "checksums enabled"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1068
+#: src/Common/LinuxKernel.vala:1072
 #, c-format
 msgid "Downloading %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1085
+#: src/Common/LinuxKernel.vala:1089
 #, c-format
 msgid "Incomplete download: %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1095
+#: src/Common/LinuxKernel.vala:1099
 #, c-format
 msgid "No checksum for %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1098
+#: src/Common/LinuxKernel.vala:1102
 #, c-format
 msgid "Checksum mismatch: %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1118
+#: src/Common/LinuxKernel.vala:1122
 msgid "Lock/Unlock: no kernels specified"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1120
+#: src/Common/LinuxKernel.vala:1124
 msgid "lock"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1121
+#: src/Common/LinuxKernel.vala:1125
 msgid "unlock"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1126
+#: src/Common/LinuxKernel.vala:1130
 msgid "ok"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1126
+#: src/Common/LinuxKernel.vala:1130
 msgid "failed"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1138
+#: src/Common/LinuxKernel.vala:1142
 msgid "Download: no downloadable kernels specified"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1159
+#: src/Common/LinuxKernel.vala:1163
 #, c-format
 msgid "%s is already installed"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1164 src/Common/LinuxKernel.vala:1212
-#: src/Common/LinuxKernel.vala:1256
+#: src/Common/LinuxKernel.vala:1168 src/Common/LinuxKernel.vala:1216
+#: src/Common/LinuxKernel.vala:1260
 #, c-format
 msgid "%s is locked"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1169
+#: src/Common/LinuxKernel.vala:1173
 #, c-format
 msgid "%s is invalid"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1174
+#: src/Common/LinuxKernel.vala:1178
 #, c-format
 msgid "%s download failed"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1178
+#: src/Common/LinuxKernel.vala:1182
 #, c-format
 msgid "Installing %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1182
+#: src/Common/LinuxKernel.vala:1186
 msgid "Install: no installable kernels specified"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1207 src/Common/LinuxKernel.vala:1248
+#: src/Common/LinuxKernel.vala:1211 src/Common/LinuxKernel.vala:1252
 #, c-format
 msgid "%s is running"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1216
+#: src/Common/LinuxKernel.vala:1220
 #, c-format
 msgid "Uninstalling %s"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1219
+#: src/Common/LinuxKernel.vala:1223
 msgid "found"
 msgstr "설립하다"
 
-#: src/Common/LinuxKernel.vala:1223
+#: src/Common/LinuxKernel.vala:1227
 msgid "Uninstall: no uninstallable packages found"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1252
+#: src/Common/LinuxKernel.vala:1256
 #, c-format
 msgid "%s is the highest installed version"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1264
+#: src/Common/LinuxKernel.vala:1268
 msgid "Could not find running kernel in list"
 msgstr "현재 실행 중인 커널을 찾을 수 없습니다"
 
-#: src/Common/LinuxKernel.vala:1269
+#: src/Common/LinuxKernel.vala:1273
 msgid "No old kernels to uninstall"
 msgstr ""
 
-#: src/Common/LinuxKernel.vala:1282
+#: src/Common/LinuxKernel.vala:1286
 msgid "No updates"
 msgstr ""
 
@@ -305,7 +305,7 @@ msgstr "사이트에 도달 할 수 없습니다"
 msgid "!!! Error running %s"
 msgstr ""
 
-#: src/lib/l_exec.vala:9 src/Gtk/MainWindow.vala:344
+#: src/lib/l_exec.vala:9 src/Gtk/MainWindow.vala:345
 msgid "Unable to launch"
 msgstr ""
 
@@ -552,7 +552,7 @@ msgstr "커널 %s 사용 가능"
 msgid "Show"
 msgstr "보이기"
 
-#: src/Console/AppConsole.vala:415 src/Gtk/MainWindow.vala:328
+#: src/Console/AppConsole.vala:415 src/Gtk/MainWindow.vala:329
 msgid "Install"
 msgstr "설치"
 
@@ -564,27 +564,27 @@ msgstr "이전에 통보됨"
 msgid "Unknown option"
 msgstr ""
 
-#: src/Gtk/MainWindow.vala:172
+#: src/Gtk/MainWindow.vala:173
 msgid "Lock"
 msgstr ""
 
-#: src/Gtk/MainWindow.vala:189
+#: src/Gtk/MainWindow.vala:190
 msgid "Status"
 msgstr "상태"
 
-#: src/Gtk/MainWindow.vala:333
+#: src/Gtk/MainWindow.vala:334
 msgid "Uninstall"
 msgstr "삭제"
 
-#: src/Gtk/MainWindow.vala:339
+#: src/Gtk/MainWindow.vala:340
 msgid "Changelog, build status, etc"
 msgstr ""
 
-#: src/Gtk/MainWindow.vala:348
+#: src/Gtk/MainWindow.vala:349
 msgid "Uninstall Old"
 msgstr "오래된 커널 제거"
 
-#: src/Gtk/MainWindow.vala:349
+#: src/Gtk/MainWindow.vala:350
 msgid ""
 "Uninstall everything except:\n"
 "* the highest installed version\n"
@@ -592,39 +592,39 @@ msgid ""
 "* any kernels that are locked"
 msgstr ""
 
-#: src/Gtk/MainWindow.vala:354
+#: src/Gtk/MainWindow.vala:355
 msgid "Reload"
 msgstr "새로고침"
 
-#: src/Gtk/MainWindow.vala:355
+#: src/Gtk/MainWindow.vala:356
 msgid ""
 "Delete and reload all cached kernel info\n"
 "(the same as \"mainline --delete-cache\")"
 msgstr ""
 
-#: src/Gtk/MainWindow.vala:360
+#: src/Gtk/MainWindow.vala:361
 msgid "Settings"
 msgstr "설정"
 
-#: src/Gtk/MainWindow.vala:365
+#: src/Gtk/MainWindow.vala:366
 msgid "About"
 msgstr "정보"
 
-#: src/Gtk/MainWindow.vala:370
+#: src/Gtk/MainWindow.vala:371
 msgid "Exit"
 msgstr "출구"
 
-#: src/Gtk/MainWindow.vala:431
+#: src/Gtk/MainWindow.vala:432
 msgid ""
 "A tool for installing kernel packages\n"
 "from the Ubuntu Mainline Kernels PPA"
 msgstr ""
 
-#: src/Gtk/MainWindow.vala:444
+#: src/Gtk/MainWindow.vala:446
 msgid "Updating Kernels..."
 msgstr ""
 
-#: src/Gtk/MainWindow.vala:502
+#: src/Gtk/MainWindow.vala:508
 msgid "available"
 msgstr "사용가능"
 

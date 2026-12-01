@@ -74,6 +74,8 @@ public class LinuxKernel : GLib.Object, Gee.Comparable<LinuxKernel> {
 	public static Regex rex_image_extra = null;
 	public static Regex rex_modules = null;
 
+	static Mutex worker_mutex;
+
 	// constructor
 	public LinuxKernel(string v="",string f="generic") {
 		vprint("LinuxKernel("+v+","+f+")",4);
@@ -282,6 +284,7 @@ public class LinuxKernel : GLib.Object, Gee.Comparable<LinuxKernel> {
 	}
 
 	static bool mk_kernel_list_worker(owned Notifier? notifier) {
+		worker_mutex.lock();
 		vprint("mk_kernel_list_worker()",3);
 		if ((!App.gui_mode && !App.index_is_fresh) || Main.VERBOSE>1) vprint("Updating Kernels...");
 
@@ -388,6 +391,7 @@ public class LinuxKernel : GLib.Object, Gee.Comparable<LinuxKernel> {
 		App.run_notify_script_if_due();
 
 		if (notifier != null) notifier(true);
+		worker_mutex.unlock();
 		return true;
 	}
 
