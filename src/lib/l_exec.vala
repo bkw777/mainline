@@ -49,9 +49,17 @@ namespace l_exec {
 
 		public string[] spawn_args = {};
 		public string stdin_data = "";
-		public string status_line = "";
 		public int prg_count = 0;
 		public bool is_running = false;
+
+		// davmonk@github(claude)
+		// status_line is written from within a thread and read by external pollers
+		// get/set so both sides go through a lock and readers get their own copies
+		string _status_line = "";
+		public string status_line {
+			owned get { lock (_status_line) { return _status_line; } }
+			set { lock (_status_line) { _status_line = value; } }
+		}
 
 		protected AsyncTask() {
 		}

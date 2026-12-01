@@ -558,7 +558,7 @@ public class MainWindow : Window {
 			// external terminal app
 			var cmd = sanitize_cmd(App.term_cmd).printf(string.joinv(" ",argv));
 			vprint(cmd,3);
-			Posix.system(cmd); // cmd must block!
+			posix_system(cmd); // cmd must block!
 			update_cache();
 		}
 
