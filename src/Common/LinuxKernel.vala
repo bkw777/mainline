@@ -1032,20 +1032,32 @@ public class LinuxKernel : GLib.Object, Gee.Comparable<LinuxKernel> {
 		string[] flist = {};
 
 		// CHECKSUMS
+		// Each .deb's hash is in the CHECKSUMS file of the directory it is downloaded from,
+		// which is not always NATIVE_ARCH's: the linux-headers _all.deb is only in amd64/,
+		// and only amd64/CHECKSUMS lists it.
 		deb_checksum_list.clear();
 		if (App.verify_checksums) {
 			vprint(_("checksums enabled"),2);
 
-			// download the CHECKSUMS file
-			if (!exists(CHECKSUMS_FILE)) {
-				var dt = new DownloadTask();
-				dt.add_to_queue(new DownloadItem(CHECKSUMS_URI,Path.get_dirname(CHECKSUMS_FILE),Path.get_basename(CHECKSUMS_FILE)));
+			// CHECKSUMS url -> cache file, one for each directory the .debs come from
+			var ck = new Gee.HashMap<string,string>();
+			foreach (var u in deb_url_list.values) {
+				var d = Path.get_dirname(u);
+				var cu = d+"/CHECKSUMS";
+				if (!ck.has_key(cu)) ck[cu] = (cu==CHECKSUMS_URI) ? CHECKSUMS_FILE : CHECKSUMS_FILE+"-"+Path.get_basename(d);
+			}
+
+			// download the missing CHECKSUMS files
+			var dt = new DownloadTask();
+			int n = 0;
+			foreach (var cu in ck.keys) if (!exists(ck[cu])) { dt.add_to_queue(new DownloadItem(cu,Path.get_dirname(ck[cu]),Path.get_basename(ck[cu]))); n++; }
+			if (n>0) {
 				dt.execute();
 				while (dt.is_running) Thread.usleep(100000);
 			}
-			if (!exists(CHECKSUMS_FILE)) return false;
+			foreach (var cu in ck.keys) if (!exists(ck[cu])) return false;
 
-			// parse the CHECKSUMS file
+			// parse the CHECKSUMS files, taking each .deb's hash only from its own directory's file
 			// extract the sha256 hashes and save in aria2c format
 			// 52e8d02b2975920e7cc9a9d57843fcb8049addf53f1894073afce02d0e7351b2  linux-image-unsigned-6.2.9-060209-generic_6.2.9-060209.202303301133_amd64.deb
 			// deb_checksum_list[filename]="sha-256=hash"
@@ -1053,9 +1065,18 @@ public class LinuxKernel : GLib.Object, Gee.Comparable<LinuxKernel> {
 			// aria2c -h#checksum  ;aria2c -v |grep "^Hash Algorithms:"
 			// FIXME assumption: if 1st word is 64 bytes then it is a sha256 hash
 			// FIXME assumption: there will always be exactly 2 spaces between hash & filename
-			foreach (string l in fread(CHECKSUMS_FILE).split("\n")) {
-				var w = l.split(" ");
-				if (w.length==3 && w[0].length==64) deb_checksum_list[w[2]] = "sha-256="+w[0];
+			var hashes = new Gee.HashMap<string,Gee.HashMap<string,string>>(); // cache file -> (filename -> hash)
+			foreach (var cf in ck.values) {
+				var h = new Gee.HashMap<string,string>();
+				foreach (string l in fread(cf).split("\n")) {
+					var w = l.split(" ");
+					if (w.length==3 && w[0].length==64) h[w[2]] = "sha-256="+w[0];
+				}
+				hashes[cf] = h;
+			}
+			foreach (var f in deb_url_list.keys) {
+				var h = hashes[ck[Path.get_dirname(deb_url_list[f])+"/CHECKSUMS"]];
+				if (h.has_key(f)) deb_checksum_list[f] = h[f];
 			}
 		}
 
