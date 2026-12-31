@@ -25,7 +25,8 @@ public class Package : GLib.Object {
 		vprint("mk_dpkg_list()",3);
 		dpkg_list.clear();
 		string std_out, std_err;
-		exec_sync("dpkg-query -f '${Package}|${Version}|${Architecture}|${db:Status-Abbrev}\n' -W 'linux-image-*' 'linux-modules-*' 'linux-headers-*'", out std_out, out std_err);
+		// Include split modules like linux-main-modules-zfs-7.3.0-23-generic, not tracking packages like linux-main-modules-azure-fde.
+		exec_sync("dpkg-query -f '${Package}|${Version}|${Architecture}|${db:Status-Abbrev}\n' -W 'linux-image-*' 'linux-modules-*' 'linux-main-modules-*-[0-9]*.[0-9]*.[0-9]*-*' 'linux-headers-*'", out std_out, out std_err);
 		if (std_out!=null) foreach (var row in std_out.split("\n")) {
 			var x = row.split("|");
 			if (x.length != 4) continue;
